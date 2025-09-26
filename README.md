@@ -1,11 +1,11 @@
-# Mini Paint App 🎨
+# Mini Paint App 
 
 A simple paint app built with **Python** and **Pygame**.
 Draw, change brush colors & size, use an eraser, and save your artwork!
 
 ---
 
-## ✨ Features
+##  Features
 
 - Draw freely with the mouse
 - Adjustable brush size (**UP / DOWN** keys)
@@ -17,7 +17,7 @@ Draw, change brush colors & size, use an eraser, and save your artwork!
 
 ---
 
-## 🛠 Requirements
+##  Requirements
 
 - Python 3.6+
 - [Pygame](https://www.pygame.org/)
@@ -28,7 +28,7 @@ Install Pygame:
 pip install pygame
 ```
 ---
-## 🚀 Usage
+##  Usage
 Run the app:
 
 ```bash
@@ -38,7 +38,7 @@ Use your mouse and keyboard shortcuts to draw and customize your artwork.
 
 ---
 
-## 🎹 Keyboard Controls
+##  Keyboard Controls
 | Key               | Action                         |
 | ----------------- | ------------------------------ |
 | UP / DOWN         | Increase / decrease brush size |
@@ -50,4 +50,5 @@ Use your mouse and keyboard shortcuts to draw and customize your artwork.
 
 
 ---
-## 📸 Screenshot
+##  Screenshot
+![A screenshot of the Mini Paint App](drawing.png)
